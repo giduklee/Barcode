@@ -2,7 +2,7 @@
 
 천호역 시설관리 자재 장부 앱을 만들기 전에 **PC에서 직접 자재를 입력하고, PC 프린터로 바코드 라벨을 인쇄해 보는 테스트용 웹**입니다.
 
-- 주소: https://giduklee.github.io/barcode-inventory/
+- 주소: https://giduklee.github.io/barcode/
 - PC 웹: 자재 등록·입출고·재고, 바코드/QR 라벨 미리보기, **PC 프린터 인쇄**(A4 격자 · 라벨지 크기), PNG 저장, CSV/JSON 백업
 - 휴대폰: 카메라 바코드 스캔, 사진 스캔, 홈 화면에 앱처럼 설치(PWA)
 
