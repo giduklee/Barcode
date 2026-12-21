@@ -3,7 +3,7 @@
    - 그 밖의 같은 출처 정적 파일(manifest·아이콘 등): stale-while-revalidate
 */
 const CACHE_NAME = "barcode-pwa-v1";
-const SCOPE_URL = self.registration.scope; // e.g. https://giduklee.github.io/barcode/
+const SCOPE_URL = self.registration.scope; // e.g. https://giduklee.github.io/Barcode/
 const SCOPE_PATH = new URL(SCOPE_URL).pathname;
 const INDEX_URL = SCOPE_URL + "index.html";
 const PRECACHE_URLS = [
